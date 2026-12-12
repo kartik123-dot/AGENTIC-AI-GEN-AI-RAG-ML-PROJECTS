@@ -1,0 +1,40 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into as of 1 January 2026 between Acme Software Pvt Ltd ("Provider") and Globex Corporation ("Client").
+
+1. Definitions
+1.1 "Confidential Information" means any non-public information disclosed by one party to the other, whether written or oral.
+1.2 "Services" means the software development and support services described in each Statement of Work.
+
+2. Term and Renewal
+2.1 Initial Term. This Agreement commences on the Effective Date and continues for twenty-four (24) months.
+2.2 Renewal. The Agreement renews automatically for successive twelve (12) month periods unless either party gives ninety (90) days written notice of non-renewal.
+
+3. Fees and Payment
+3.1 Fees. Client shall pay the fees set out in the applicable Statement of Work.
+3.2 Invoices. Provider shall invoice monthly and Client shall pay each invoice within thirty (30) days of receipt.
+3.3 Late Payment. Overdue amounts bear interest at 1.5% per month, or the maximum rate permitted by law if lower.
+
+4. Termination
+4.1 Termination for Convenience. Either party may terminate this Agreement for any reason by giving sixty (60) days prior written notice.
+4.2 Termination for Cause. Either party may terminate immediately by written notice if the other party materially breaches this Agreement and fails to cure within thirty (30) days of notice.
+4.3 Effect of Termination. Client shall pay for all Services performed up to the termination date.
+
+5. Confidentiality
+5.1 Each party shall keep the other party's Confidential Information strictly confidential and use it solely to perform this Agreement.
+5.2 These obligations survive for five (5) years after termination of this Agreement.
+
+6. Limitation of Liability
+6.1 Neither party shall be liable for indirect, incidental or consequential damages.
+6.2 Each party's total aggregate liability under this Agreement shall not exceed the fees paid by Client in the twelve (12) months preceding the claim.
+6.3 The cap in Section 6.2 does not apply to breach of confidentiality or to a security breach involving personal data.
+
+7. Data Protection
+7.1 Provider shall process personal data only on documented instructions from Client and shall notify Client of any security breach within seventy-two (72) hours.
+
+8. Assignment
+8.1 Neither party may assign this Agreement without the prior written consent of the other party, except to a successor in a merger or sale of substantially all assets.
+
+9. Governing Law and Disputes
+9.1 This Agreement is governed by the laws of India.
+9.2 Any dispute shall be finally resolved by arbitration in Hyderabad under the Arbitration and Conciliation Act, 1996, before a sole arbitrator.
